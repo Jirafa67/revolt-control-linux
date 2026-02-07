@@ -1,0 +1,59 @@
+# Per-key RGB configuration - Gaming Profile
+# Format: KEY_NAME=RRGGBB
+# Use 'revolt-control key list' to see all available key names
+
+# WASD keys - bright red for movement
+W=FF3333
+A=FF3333
+S=FF3333
+D=FF3333
+
+# Arrow keys - green
+UP=33FF33
+DOWN=33FF33
+LEFT=33FF33
+RIGHT=33FF33
+
+# Space - blue accent
+SPACE=6666FF
+
+# Shift and Ctrl - orange for modifiers
+LSHIFT=FF9900
+LCTRL=FF9900
+
+# ESC - red
+ESC=FF0000
+
+# Number keys 1-5 - cyan for ability keys
+1=00CCFF
+2=00CCFF
+3=00CCFF
+4=00CCFF
+5=00CCFF
+
+# E and R - yellow for interact/reload
+E=FFFF00
+R=FFFF00
+
+# Q - purple for ability
+Q=CC00FF
+
+# F - white for use
+F=FFFFFF
+
+# Tab - dim blue for menu
+TAB=333366
+
+# Function keys dim
+F1=333333
+F2=333333
+F3=333333
+F4=333333
+F5=333333
+F6=333333
+F7=333333
+F8=333333
+F9=333333
+F10=333333
+F11=333333
+F12=333333

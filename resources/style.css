@@ -1,0 +1,248 @@
+/* Revolt Control Center - GTK4 Stylesheet */
+
+/* Main window */
+window {
+    background-color: #1a1a2e;
+}
+
+/* Header bar */
+headerbar {
+    background: linear-gradient(to right, #667eea, #764ba2);
+    color: white;
+}
+
+headerbar title {
+    font-weight: bold;
+}
+
+/* Status bar */
+.status-bar {
+    background-color: #16213e;
+    padding: 10px;
+    border-top: 1px solid #0f3460;
+}
+
+/* Temperature labels */
+.temperature {
+    font-weight: bold;
+    font-family: monospace;
+}
+
+.temp-normal {
+    color: #00ff88;
+}
+
+.temp-warm {
+    color: #ffa500;
+}
+
+.temp-hot {
+    color: #ff4444;
+}
+
+.temperature-large {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+/* Mode label */
+.mode-label {
+    font-weight: bold;
+    color: #00d4ff;
+}
+
+/* Frames */
+frame {
+    margin: 5px;
+}
+
+frame > label {
+    font-weight: bold;
+    color: #a0a0a0;
+}
+
+/* Level bars */
+levelbar {
+    min-height: 20px;
+}
+
+levelbar block.low {
+    background-color: #00ff88;
+}
+
+levelbar block.medium {
+    background-color: #ffa500;
+}
+
+levelbar block.high {
+    background-color: #ff4444;
+}
+
+levelbar block.full {
+    background-color: #00d4ff;
+}
+
+/* Scales */
+scale {
+    min-height: 30px;
+}
+
+scale trough {
+    background-color: #2a2a4e;
+    border-radius: 5px;
+}
+
+scale highlight {
+    background: linear-gradient(to right, #667eea, #764ba2);
+    border-radius: 5px;
+}
+
+/* Buttons */
+button.suggested-action {
+    background: linear-gradient(to right, #00d4ff, #00ff88);
+    color: #1a1a2e;
+    font-weight: bold;
+}
+
+button.suggested-action:hover {
+    background: linear-gradient(to right, #00e5ff, #00ff99);
+}
+
+/* Toggle buttons for mode selection */
+togglebutton {
+    background-color: #2a2a4e;
+    border: 2px solid #3a3a5e;
+    border-radius: 10px;
+    transition: all 200ms ease;
+}
+
+togglebutton:checked {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border-color: #00d4ff;
+}
+
+togglebutton:hover {
+    border-color: #00d4ff;
+}
+
+/* Color buttons */
+colorbutton {
+    border-radius: 5px;
+    border: 2px solid #3a3a5e;
+}
+
+colorbutton:hover {
+    border-color: #00d4ff;
+}
+
+/* Switches */
+switch {
+    background-color: #2a2a4e;
+    border-radius: 14px;
+}
+
+switch:checked {
+    background-color: #00d4ff;
+}
+
+switch slider {
+    background-color: #ffffff;
+    border-radius: 12px;
+}
+
+/* Expanders */
+expander {
+    margin: 5px;
+}
+
+expander title {
+    font-weight: bold;
+}
+
+/* Combo boxes */
+combobox button {
+    background-color: #2a2a4e;
+    border: 1px solid #3a3a5e;
+}
+
+combobox button:hover {
+    border-color: #00d4ff;
+}
+
+/* Spin buttons */
+spinbutton {
+    background-color: #2a2a4e;
+    border: 1px solid #3a3a5e;
+    border-radius: 5px;
+}
+
+spinbutton:focus {
+    border-color: #00d4ff;
+}
+
+/* Key label in keyboard page */
+.key-label {
+    font-family: monospace;
+    font-weight: bold;
+    font-size: 1.2em;
+    color: #00d4ff;
+    padding: 5px 10px;
+    background-color: #2a2a4e;
+    border-radius: 5px;
+}
+
+/* Stack switcher */
+stackswitcher button {
+    background-color: transparent;
+    border: none;
+    border-bottom: 3px solid transparent;
+    border-radius: 0;
+    padding: 10px 20px;
+}
+
+stackswitcher button:checked {
+    border-bottom-color: #00d4ff;
+    color: #00d4ff;
+}
+
+stackswitcher button:hover {
+    background-color: rgba(0, 212, 255, 0.1);
+}
+
+/* Separators */
+separator {
+    background-color: #3a3a5e;
+    min-width: 1px;
+    min-height: 1px;
+}
+
+/* Labels */
+label {
+    color: #e0e0e0;
+}
+
+/* Entry fields */
+entry {
+    background-color: #2a2a4e;
+    border: 1px solid #3a3a5e;
+    border-radius: 5px;
+    color: #ffffff;
+    padding: 5px;
+}
+
+entry:focus {
+    border-color: #00d4ff;
+}
+
+/* Notebook/Stack pages */
+stack {
+    background-color: #1a1a2e;
+}
+
+/* Tooltips */
+tooltip {
+    background-color: #16213e;
+    border: 1px solid #00d4ff;
+    border-radius: 5px;
+    color: #ffffff;
+}

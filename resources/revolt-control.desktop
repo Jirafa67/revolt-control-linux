@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Revolt Control Center
+Comment=Control center for PcCom Revolt gaming laptops
+Exec=pkexec revolt-control-gui
+Icon=revolt-control
+Terminal=false
+Type=Application
+Categories=System;Settings;HardwareSettings;
+Keywords=fan;rgb;keyboard;gaming;laptop;performance;
+StartupNotify=true
